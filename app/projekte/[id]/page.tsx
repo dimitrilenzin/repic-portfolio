@@ -2,6 +2,7 @@ import Link from 'next/link';
 import { notFound } from 'next/navigation';
 import { Project, CATEGORY_LABELS, CATEGORY_ICONS, STATUS_LABELS } from '@/types/project';
 import projectsData from '@/data/projects.json';
+import ProjectImage from '@/components/ProjectImage';
 
 const STATUS_COLORS: Record<string, string> = {
   aktiv:         'bg-green-100 text-green-800 border-green-200',
@@ -68,19 +69,14 @@ export default async function ProjectDetailPage({ params }: { params: Promise<{ 
           {project.images && project.images.length > 0 ? (
             <div className={`grid ${project.images.length > 1 ? 'grid-cols-2' : 'grid-cols-1'} gap-0.5 bg-gray-200`}>
               {project.images.slice(0, 2).map((src, i) => (
-                <div key={i} className="relative bg-gradient-to-br from-blue-50 to-green-50" style={{ height: '260px' }}>
-                  <img src={src} alt={`${project.title.de} – Bild ${i + 1}`}
-                    className="w-full h-full object-cover"
-                    onError={(e) => {
-                      const el = e.target as HTMLImageElement;
-                      el.style.display = 'none';
-                      el.parentElement!.innerHTML = `<div class="flex items-center justify-center h-full text-6xl">${CATEGORY_ICONS[project.category]}</div>`;
-                    }}
-                  />
-                  <div className="absolute bottom-2 right-2 bg-black/40 text-white text-xs px-2 py-0.5 rounded-full">
-                    Bild {i + 1}/{project.images!.length}
-                  </div>
-                </div>
+                <ProjectImage
+                  key={i}
+                  src={src}
+                  alt={`${project.title.de} – Bild ${i + 1}`}
+                  category={project.category}
+                  index={i}
+                  total={project.images!.length}
+                />
               ))}
             </div>
           ) : (

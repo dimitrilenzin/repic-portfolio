@@ -1,0 +1,268 @@
+{
+  "projects": [
+    {
+      "id": "PRJ-001",
+      "slug": "solar-kenia-001",
+      "title": {
+        "de": "Solare Minigrid-Versorgung in ländlichen Gemeinden Kenias",
+        "en": "Solar Mini-Grid Supply for Rural Communities in Kenya",
+        "fr": "Alimentation par mini-réseau solaire dans les communautés rurales du Kenya"
+      },
+      "shortDescription": {
+        "de": "Aufbau von 12 solaren Minigrid-Anlagen zur zuverlässigen Stromversorgung von 5'000 Haushalten.",
+        "en": "Installation of 12 solar mini-grid systems to provide reliable electricity for 5,000 households.",
+        "fr": "Installation de 12 mini-réseaux solaires pour alimenter 5 000 ménages en électricité fiable."
+      },
+      "longDescription": {
+        "de": "Das Projekt zielt auf die Elektrifizierung abgelegener Gemeinden in Kenia. Durch dezentrale Solaranlagen mit Batteriespeicher werden Haushalte, Schulen und Gesundheitszentren zuverlässig mit Strom versorgt.",
+        "en": "The project aims to electrify remote communities in Kenya. Decentralized solar systems with battery storage provide reliable power to households, schools, and health centers.",
+        "fr": "Le projet vise à électrifier les communautés isolées du Kenya grâce à des systèmes solaires décentralisés avec stockage par batterie."
+      },
+      "country": "KE",
+      "region": "Afrika",
+      "category": "solar",
+      "status": "aktiv",
+      "year": 2021,
+      "budget": 1850000,
+      "partners": [
+        {
+          "name": "SECO",
+          "logoUrl": "/logos/seco.svg"
+        },
+        {
+          "name": "Kenya Power",
+          "logoUrl": "/logos/kenya-power.svg"
+        }
+      ],
+      "tags": [
+        "Solar",
+        "Minigrid",
+        "Elektrifizierung",
+        "Afrika"
+      ],
+      "images": [
+        "/images/prj-001a.jpg",
+        "/images/prj-001b.jpg"
+      ],
+      "createdAt": "2021-03-15T08:00:00Z",
+      "updatedAt": "2026-02-23T22:04:50.193Z",
+      "image1": "/images/prj-001a.jpg",
+      "image2": "/images/prj-001b.jpg"
+    },
+    {
+      "id": "PRJ-002",
+      "slug": "biomasse-ghana-002",
+      "title": {
+        "de": "Biomasse-Kraftwerk zur Abfallverwertung in Accra",
+        "en": "Biomass Power Plant for Waste Valorization in Accra",
+        "fr": "Centrale biomasse pour la valorisation des déchets à Accra"
+      },
+      "shortDescription": {
+        "de": "Umwandlung von organischen Abfällen in saubere Energie für 3'000 Haushalte in Accra.",
+        "en": "Conversion of organic waste into clean energy for 3,000 households in Accra.",
+        "fr": "Conversion des déchets organiques en énergie propre pour 3 000 ménages à Accra."
+      },
+      "longDescription": {
+        "de": "Eine innovative Biomasse-Anlage in Accra verwertet organische Siedlungsabfälle zur Stromerzeugung. Das Projekt reduziert Deponieemissionen und versorgt Stadtteile zuverlässig mit erneuerbarer Energie.",
+        "en": "An innovative biomass plant in Accra converts organic municipal waste into electricity, reducing landfill emissions while supplying renewable energy to urban districts.",
+        "fr": "Une installation innovante à Accra convertit les déchets organiques municipaux en électricité, réduisant les émissions des décharges tout en fournissant de l'énergie renouvelable."
+      },
+      "country": "GH",
+      "region": "Afrika",
+      "category": "biomasse",
+      "status": "aktiv",
+      "year": 2020,
+      "budget": 2400000,
+      "partners": [
+        {
+          "name": "DEZA",
+          "logoUrl": "/logos/deza.svg"
+        },
+        {
+          "name": "Accra Metropolitan Assembly"
+        }
+      ],
+      "tags": [
+        "Biomasse",
+        "Abfallverwertung",
+        "Afrika",
+        "Urban"
+      ],
+      "images": [
+        "/images/prj-002a.jpg",
+        "/images/prj-002b.jpg"
+      ],
+      "createdAt": "2020-06-01T08:00:00Z",
+      "updatedAt": "2024-02-20T10:00:00Z"
+    },
+    {
+      "id": "PRJ-003",
+      "slug": "wasserkraft-nepal-003",
+      "title": {
+        "de": "Kleinwasserkraft für Bergdörfer in Nepal",
+        "en": "Small Hydropower for Mountain Villages in Nepal",
+        "fr": "Micro-hydroélectricité pour les villages de montagne au Népal"
+      },
+      "shortDescription": {
+        "de": "Bau von 8 Kleinwasserkraftwerken zur ganzjährigen Stromversorgung von 12 Bergdörfern.",
+        "en": "Construction of 8 small hydropower plants providing year-round electricity to 12 mountain villages.",
+        "fr": "Construction de 8 petites centrales hydroélectriques alimentant 12 villages de montagne toute l'année."
+      },
+      "longDescription": {
+        "de": "In den abgelegenen Bergregionen Nepals werden Kleinwasserkraftanlagen realisiert, die von lokalen Gemeinschaften betrieben werden. Das Projekt umfasst Ausbildungsmaßnahmen für lokale Techniker.",
+        "en": "Small hydropower plants are being built in remote mountain regions of Nepal, operated by local communities. The project includes training for local technicians.",
+        "fr": "Des petites centrales hydroélectriques sont construites dans les régions montagneuses isolées du Népal, exploitées par les communautés locales."
+      },
+      "country": "NP",
+      "region": "Asien",
+      "category": "wasserkraft",
+      "status": "abgeschlossen",
+      "year": 2018,
+      "endYear": 2022,
+      "budget": 980000,
+      "partners": [
+        {
+          "name": "BFE",
+          "logoUrl": "/logos/bfe.svg"
+        },
+        {
+          "name": "Nepal Electricity Authority"
+        }
+      ],
+      "tags": [
+        "Wasserkraft",
+        "Bergregion",
+        "Asien",
+        "Community"
+      ],
+      "images": [
+        "/images/prj-003a.jpg",
+        "/images/prj-003b.jpg"
+      ],
+      "createdAt": "2018-09-01T08:00:00Z",
+      "updatedAt": "2022-11-30T16:00:00Z"
+    },
+    {
+      "id": "PRJ-004",
+      "slug": "effizienz-vietnam-004",
+      "title": {
+        "de": "Energieeffizienz in der Textilindustrie Vietnams",
+        "en": "Energy Efficiency in Vietnam's Textile Industry",
+        "fr": "Efficacité énergétique dans l'industrie textile du Vietnam"
+      },
+      "shortDescription": {
+        "de": "Reduzierung des Energieverbrauchs in 50 Textilfabriken um durchschnittlich 30 Prozent.",
+        "en": "Reducing energy consumption in 50 textile factories by an average of 30 percent.",
+        "fr": "Réduction de la consommation d'énergie dans 50 usines textiles de 30 % en moyenne."
+      },
+      "longDescription": {
+        "de": "Durch Energieaudits, technische Verbesserungen und Mitarbeiterschulungen wird der Energieverbrauch in der vietnamesischen Textilindustrie nachhaltig gesenkt. Kohlendioxidemissionen werden um 45'000 Tonnen jährlich reduziert.",
+        "en": "Energy audits, technical improvements and staff training sustainably reduce energy consumption in Vietnam's textile industry, cutting CO2 emissions by 45,000 tonnes annually.",
+        "fr": "Des audits énergétiques, des améliorations techniques et des formations réduisent durablement la consommation d'énergie dans l'industrie textile vietnamienne."
+      },
+      "country": "VN",
+      "region": "Asien",
+      "category": "ressourceneffizienz",
+      "status": "aktiv",
+      "year": 2022,
+      "budget": 1200000,
+      "partners": [
+        {
+          "name": "SECO",
+          "logoUrl": "/logos/seco.svg"
+        },
+        {
+          "name": "BAFU",
+          "logoUrl": "/logos/bafu.svg"
+        }
+      ],
+      "tags": [
+        "Effizienz",
+        "Industrie",
+        "Asien",
+        "CO2-Reduktion"
+      ],
+      "images": [
+        "/images/prj-004a.jpg",
+        "/images/prj-004b.jpg"
+      ],
+      "createdAt": "2022-01-15T08:00:00Z",
+      "updatedAt": "2024-03-05T09:00:00Z"
+    },
+    {
+      "id": "PRJ-005",
+      "slug": "wind-marokko-005",
+      "title": {
+        "de": "Windenergieprojekt in der Sahara-Region Marokkos",
+        "en": "Wind Energy Project in Morocco's Sahara Region",
+        "fr": "Projet éolien dans la région saharienne du Maroc"
+      },
+      "shortDescription": {
+        "de": "Errichtung eines 15-MW-Windparks zur Versorgung von 20'000 Haushalten mit sauberem Strom.",
+        "en": "Construction of a 15 MW wind farm to supply 20,000 households with clean electricity.",
+        "fr": "Construction d'un parc éolien de 15 MW pour alimenter 20 000 ménages en électricité propre."
+      },
+      "longDescription": {
+        "de": "In der windreichen Sahara-Region wird ein moderner Windpark mit 10 Turbinen realisiert. Das Projekt ist Teil der nationalen Klimastrategie Marokkos und trägt zur Reduktion fossiler Energieträger bei.",
+        "en": "A modern wind farm with 10 turbines is being built in the wind-rich Sahara region as part of Morocco's national climate strategy.",
+        "fr": "Un parc éolien moderne de 10 turbines est construit dans la région sahélienne ventée dans le cadre de la stratégie climatique nationale du Maroc."
+      },
+      "country": "MA",
+      "region": "Afrika",
+      "category": "wind",
+      "status": "in_planung",
+      "year": 2024,
+      "budget": 4500000,
+      "partners": [
+        {
+          "name": "DEZA",
+          "logoUrl": "/logos/deza.svg"
+        },
+        {
+          "name": "MASEN – Moroccan Agency for Sustainable Energy"
+        }
+      ],
+      "tags": [
+        "Wind",
+        "Nordafrika",
+        "Sahara",
+        "Großprojekt"
+      ],
+      "images": [
+        "/images/prj-005a.jpg",
+        "/images/prj-005b.jpg"
+      ],
+      "createdAt": "2024-01-20T08:00:00Z",
+      "updatedAt": "2024-04-01T11:00:00Z"
+    },
+    {
+      "id": "aaa",
+      "slug": "rollout",
+      "title": {
+        "de": "aa",
+        "en": "",
+        "fr": ""
+      },
+      "shortDescription": {
+        "de": "aa",
+        "en": "",
+        "fr": ""
+      },
+      "longDescription": {
+        "de": "aa",
+        "en": "",
+        "fr": ""
+      },
+      "country": "IN",
+      "region": "",
+      "category": "solar",
+      "status": "aktiv",
+      "year": 2026,
+      "endYear": 2017,
+      "tags": [],
+      "partners": [],
+      "createdAt": "2026-02-23T21:32:20.753Z",
+      "updatedAt": "2026-02-23T21:32:20.753Z"
+    }
+  ]
+}

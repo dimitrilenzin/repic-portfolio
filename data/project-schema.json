@@ -1,0 +1,64 @@
+{
+  "$schema": "http://json-schema.org/draft-07/schema#",
+  "title": "repic Project Schema",
+  "description": "Schema für das repic.ch Projektportfolio (dreisprachig: DE / EN / FR)",
+  "type": "object",
+  "properties": {
+    "projects": {
+      "type": "array",
+      "items": { "$ref": "#/definitions/Project" }
+    }
+  },
+  "definitions": {
+    "Project": {
+      "type": "object",
+      "required": ["id", "title", "shortDescription", "country", "category", "status", "year"],
+      "properties": {
+        "id":          { "type": "string", "description": "Eindeutige Projekt-ID, z. B. 'PRJ-001'" },
+        "title":       { "$ref": "#/definitions/I18nString" },
+        "shortDescription": { "$ref": "#/definitions/I18nString" },
+        "longDescription":  { "$ref": "#/definitions/I18nString" },
+        "country":     { "type": "string", "description": "ISO 3166-1 alpha-2 Ländercode, z. B. 'KE'" },
+        "region":      { "type": "string", "description": "Kontinent / Region, z. B. 'Afrika'" },
+        "category": {
+          "type": "string",
+          "enum": ["solar", "biomasse", "wind", "wasserkraft", "ressourceneffizienz", "sonstige"]
+        },
+        "status": {
+          "type": "string",
+          "enum": ["aktiv", "abgeschlossen", "in_planung"]
+        },
+        "year":        { "type": "integer", "description": "Startjahr des Projekts" },
+        "endYear":     { "type": "integer", "description": "Abschlussjahr (optional)" },
+        "budget":      { "type": "number",  "description": "Budget in CHF" },
+        "partners":    {
+          "type": "array",
+          "items": { "$ref": "#/definitions/Partner" }
+        },
+        "tags":        { "type": "array", "items": { "type": "string" } },
+        "imageUrl":    { "type": "string" },
+        "slug":        { "type": "string", "description": "URL-freundlicher Bezeichner" },
+        "createdAt":   { "type": "string", "format": "date-time" },
+        "updatedAt":   { "type": "string", "format": "date-time" }
+      }
+    },
+    "I18nString": {
+      "type": "object",
+      "required": ["de", "en", "fr"],
+      "properties": {
+        "de": { "type": "string" },
+        "en": { "type": "string" },
+        "fr": { "type": "string" }
+      }
+    },
+    "Partner": {
+      "type": "object",
+      "required": ["name"],
+      "properties": {
+        "name":    { "type": "string" },
+        "logoUrl": { "type": "string" },
+        "website": { "type": "string", "format": "uri" }
+      }
+    }
+  }
+}
